@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developers | NexaOS</title>
+
+    <link rel="icon" href="../assets/images/icon.png">
+    <link rel="stylesheet" href="../css/main.css">
+
+    <style>
+        .developers-hero {
+            max-width: 1000px;
+            margin: auto;
+            padding: 120px 25px 70px;
+            text-align: center;
+        }
+
+        .developers-hero h1 {
+            font-size: clamp(40px, 6vw, 65px);
+            letter-spacing: -3px;
+            margin-bottom: 20px;
+        }
+
+        .developers-hero h1 span {
+            color: var(--accent);
+        }
+
+        .developers-hero p {
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+
+        .developer-card {
+            max-width: 420px;
+            margin: 20px auto 120px;
+            padding: 40px 30px;
+            text-align: center;
+            background: linear-gradient(
+                145deg,
+                rgba(255,255,255,0.05),
+                rgba(255,255,255,0.015)
+            );
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            transition: 0.3s ease;
+        }
+
+        .developer-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(140,174,255,0.3);
+        }
+
+        .developer-icon {
+            width: 110px;
+            height: 110px;
+            margin: 0 auto 25px;
+            border-radius: 22px;
+            overflow: hidden;
+            background: rgba(140,174,255,0.08);
+            border: 1px solid rgba(140,174,255,0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .developer-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .developer-icon-placeholder {
+            color: var(--accent);
+            font-size: 35px;
+        }
+
+        .developer-card h2 {
+            font-size: 25px;
+            margin-bottom: 8px;
+        }
+
+        .developer-role {
+            color: var(--accent);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .community-section {
+            max-width: var(--container);
+            margin: 0 auto 100px;
+            padding: 65px 25px;
+            text-align: center;
+            background: rgba(140,174,255,0.05);
+            border: 1px solid rgba(140,174,255,0.15);
+            border-radius: 18px;
+        }
+
+        .community-section h2 {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .community-section p {
+            color: var(--text-secondary);
+            margin-bottom: 25px;
+            font-size: 13px;
+        }
+
+        .discord-button {
+            display: inline-flex;
+            padding: 13px 25px;
+            color: white;
+            background: #5865F2;
+            border-radius: 9px;
+            font-size: 13px;
+            font-weight: 700;
+            transition: 0.3s ease;
+        }
+
+        .discord-button:hover {
+            background: #4752c4;
+            transform: translateY(-3px);
+        }
+
+        @media (max-width: 600px) {
+            .developers-hero {
+                padding-top: 85px;
+            }
+
+            .developer-card {
+                margin-left: 20px;
+                margin-right: 20px;
+            }
+
+            .community-section {
+                margin-left: 20px;
+                margin-right: 20px;
+            }
+        }
+.nav-links a.active {
+    color: #ffffff;
+    background: rgba(140, 174, 255, 0.10);
+    border-color: rgba(140, 174, 255, 0.22);
+    box-shadow: 0 0 18px rgba(140, 174, 255, 0.05);
+}
+    </style>
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a href="../index.html" class="logo">
+                <img src="../assets/images/icon.png" alt="NexaOS">
+            </a>
+
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="documentation.html">Documentation</a>
+                <a href="developers.html" class="active">Developers</a>
+            </nav>
+
+            <a href="downloads.html" class="nav-button">
+                Download <span>↗</span>
+            </a>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="developers-hero">
+            <h1>Meet the <span>Developer.</span></h1>
+            <p>The person behind NexaOS.</p>
+        </section>
+
+        <section class="developer-card">
+
+            <div class="developer-icon">
+                <!-- Developer icon -->
+                <img src="../assets/images/developer.png" alt="Tahagaga">
+            </div>
+
+            <h2>Tahagaga</h2>
+            <div class="developer-role">Founder & Developer</div>
+
+        </section>
+
+        <section class="community-section">
+            <h2>Join Our Community.</h2>
+
+            <p>
+                Follow NexaOS and connect with our community.
+            </p>
+
+            <a
+                href="https://discord.gg/vnbtP77D44"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="discord-button"
+            >
+                Join Our Discord ↗
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>© 2026 NexaOS. All rights reserved.</p>
+            <p>Built with independence.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080a0f">
+    <meta name="description" content="NexaOS downloads and release information.">
+
+    <title>Downloads — NexaOS</title>
+
+    <link rel="icon" type="image/png" href="../assets/images/icon.png">
+
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/glass.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+
+    <style>
+        .downloads-page {
+            min-height: 75vh;
+            max-width: 1000px;
+            margin: auto;
+            padding: 100px 25px 120px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .development-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 9px 16px;
+            border: 1px solid rgba(255,190,90,.2);
+            border-radius: 50px;
+            background: rgba(255,190,90,.07);
+            color: #e8bb78;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 30px;
+        }
+
+        .development-badge span {
+            width: 7px;
+            height: 7px;
+            background: #e8bb78;
+            border-radius: 50%;
+            box-shadow: 0 0 12px #e8bb78;
+        }
+
+        .downloads-page h1 {
+            font-size: clamp(42px, 7vw, 68px);
+            line-height: 1.15;
+            letter-spacing: -3px;
+            margin-bottom: 25px;
+        }
+
+        .downloads-page h1 span {
+            color: #8caeff;
+        }
+
+        .downloads-description {
+            max-width: 580px;
+            color: var(--text-secondary);
+            font-size: 14px;
+            line-height: 2;
+            margin-bottom: 55px;
+        }
+
+        .release-card {
+            width: 100%;
+            max-width: 650px;
+            padding: 30px;
+            text-align: left;
+            background: rgba(255,255,255,.035);
+            border: 1px solid var(--border);
+            border-radius: 17px;
+            backdrop-filter: blur(20px);
+        }
+
+        .release-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .release-card-header h2 {
+            font-size: 17px;
+        }
+
+        .release-tag {
+            padding: 6px 10px;
+            color: #e8bb78;
+            background: rgba(255,190,90,.08);
+            border-radius: 6px;
+            font-size: 9px;
+            font-weight: 700;
+        }
+
+        .release-divider {
+            height: 1px;
+            background: var(--border);
+            margin-bottom: 25px;
+        }
+
+        .release-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+        }
+
+        .detail-item small {
+            display: block;
+            color: #737d90;
+            font-size: 10px;
+            margin-bottom: 7px;
+        }
+
+        .detail-item strong {
+            font-size: 12px;
+            font-weight: 600;
+            color: #dce3f2;
+        }
+
+        .release-message {
+            margin-top: 30px;
+            padding: 17px;
+            background: rgba(140,174,255,.06);
+            border: 1px solid rgba(140,174,255,.12);
+            border-radius: 10px;
+            color: #aab8d5;
+            font-size: 12px;
+            line-height: 1.8;
+        }
+
+        .back-home {
+            margin-top: 35px;
+            color: var(--text-secondary);
+            font-size: 12px;
+            transition: color .3s;
+        }
+
+        .back-home:hover {
+            color: var(--accent);
+        }
+
+        @media(max-width: 600px) {
+            .downloads-page {
+                padding-top: 75px;
+            }
+
+            .release-card {
+                padding: 22px;
+            }
+
+            .release-card-header {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a href="../index.html" class="logo">
+                <img src="../assets/images/icon.png" alt="NexaOS Logo">
+                <span>NexaOS</span>
+            </a>
+
+
+<nav class="nav-links">
+    <a href="../index.html" class="active">Home</a>
+    <a href="about.html">About</a>
+    <a href="documentation.html">Documentation</a>
+    <a href="developers.html">Developers</a>
+</nav>
+
+
+            <a href="downloads.html" class="nav-button">
+                Downloads
+                <span>↗</span>
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- Downloads -->
+    <main class="downloads-page">
+
+        <div class="development-badge">
+            <span></span>
+            CURRENTLY IN DEVELOPMENT
+        </div>
+
+        <h1>
+            Not ready<br>
+            <span>just yet.</span>
+        </h1>
+
+        <p class="downloads-description">
+            NexaOS is still being developed.
+            We're working on building and improving
+            the system before making it publicly available.
+            The first public release will be announced here.
+        </p>
+
+
+        <div class="release-card">
+
+            <div class="release-card-header">
+                <h2>NexaOS — First Public Release</h2>
+                <span class="release-tag">COMING SOON</span>
+            </div>
+
+            <div class="release-divider"></div>
+
+            <div class="release-details">
+
+                <div class="detail-item">
+                    <small>Release status</small>
+                    <strong>Not released</strong>
+                </div>
+
+                <div class="detail-item">
+                    <small>Availability</small>
+                    <strong>Not available</strong>
+                </div>
+
+                <div class="detail-item">
+                    <small>Version</small>
+                    <strong>Under development</strong>
+                </div>
+
+                <div class="detail-item">
+                    <small>Download</small>
+                    <strong>Coming soon</strong>
+                </div>
+
+            </div>
+
+            <div class="release-message">
+                <strong>ⓘ Public downloads are not available yet.</strong>
+                <br>
+                Please check back later for release announcements.
+            </div>
+
+        </div>
+
+        <a href="../index.html" class="back-home">
+            ← Back to NexaOS homepage
+        </a>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <a href="../index.html" class="logo">
+                    <img src="../assets/images/icon.png" alt="NexaOS Logo">
+                    <span>NexaOS</span>
+                </a>
+
+                <p>
+                    Built independently.<br>
+                    Designed for possibilities.
+                </p>
+            </div>
+
+            <div class="footer-links">
+
+                <div>
+                    <h4>Explore</h4>
+                    <a href="../index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="downloads.html">Downloads</a>
+                </div>
+
+                <div>
+                    <h4>Resources</h4>
+                    <a href="documentation.html">Documentation</a>
+                    <a href="developers.html">Developers</a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 NexaOS Project. All rights reserved.</span>
+            <span>Made with independence.</span>
+        </div>
+
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/animations.js"></script>
+
+</body>
+</html>
+	

@@ -1,0 +1,477 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080a0f">
+    <meta name="description" content="Learn about NexaOS, an independent operating system built from the ground up.">
+
+    <title>About — NexaOS</title>
+
+    <link rel="icon" type="image/png" href="../assets/images/icon.png">
+
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/glass.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+
+    <style>
+        /* ABOUT HERO */
+
+        .about-hero {
+            max-width: 1050px;
+            margin: auto;
+            padding: 120px 25px 100px;
+            text-align: center;
+        }
+
+        .about-label {
+            display: inline-block;
+            color: var(--accent);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            margin-bottom: 25px;
+        }
+
+        .about-hero h1 {
+            font-size: clamp(42px, 7vw, 72px);
+            line-height: 1.15;
+            letter-spacing: -3px;
+            margin-bottom: 28px;
+        }
+
+        .about-hero h1 span {
+            color: var(--accent);
+        }
+
+        .about-hero > p {
+            max-width: 650px;
+            margin: auto;
+            color: var(--text-secondary);
+            font-size: 15px;
+            line-height: 2;
+        }
+
+
+        /* ABOUT CONTENT */
+
+        .about-content {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px 25px 120px;
+        }
+
+        .about-block {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 80px;
+            padding: 55px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .about-block h2 {
+            font-size: 27px;
+            letter-spacing: -1px;
+        }
+
+        .about-block h2 span {
+            color: var(--accent);
+        }
+
+        .about-text p {
+            color: var(--text-secondary);
+            font-size: 13px;
+            line-height: 2.1;
+            margin-bottom: 18px;
+        }
+
+
+        /* PRINCIPLES */
+
+        .principles {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 17px;
+            margin-top: 35px;
+        }
+
+        .principle-card {
+            padding: 25px;
+            min-height: 190px;
+            background: rgba(255,255,255,.025);
+            border: 1px solid var(--border);
+            border-radius: 13px;
+            transition: .3s ease;
+        }
+
+        .principle-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(140,174,255,.3);
+            background: rgba(140,174,255,.045);
+        }
+
+        .principle-icon {
+            font-size: 23px;
+            color: var(--accent);
+            margin-bottom: 20px;
+        }
+
+        .principle-card h3 {
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .principle-card p {
+            color: var(--text-secondary);
+            font-size: 11px;
+            line-height: 1.9;
+        }
+
+
+        /* PROJECT STATUS */
+
+        .about-status {
+            max-width: 1050px;
+            margin: 0 auto 110px;
+            padding: 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+            background: linear-gradient(
+                110deg,
+                rgba(140,174,255,.09),
+                rgba(255,255,255,.02)
+            );
+            border: 1px solid rgba(140,174,255,.16);
+            border-radius: 16px;
+        }
+
+        .about-status h2 {
+            font-size: 22px;
+            margin-bottom: 9px;
+        }
+
+        .about-status p {
+            color: var(--text-secondary);
+            font-size: 12px;
+        }
+
+        .status-label {
+            flex-shrink: 0;
+            padding: 9px 14px;
+            color: #e8bb78;
+            background: rgba(255,190,90,.08);
+            border: 1px solid rgba(255,190,90,.18);
+            border-radius: 7px;
+            font-size: 10px;
+            font-weight: 700;
+        }
+
+
+        /* RESPONSIVE */
+
+        @media(max-width: 750px) {
+            .about-block {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .principles {
+                grid-template-columns: 1fr;
+            }
+
+            .about-status {
+                margin-left: 20px;
+                margin-right: 20px;
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .about-hero {
+                padding-top: 85px;
+            }
+        }
+.nav-links a.active {
+    color: #ffffff;
+    background: rgba(140, 174, 255, 0.10);
+    border-color: rgba(140, 174, 255, 0.22);
+    box-shadow: 0 0 18px rgba(140, 174, 255, 0.05);
+}
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a href="../index.html" class="logo">
+                <img src="../assets/images/icon.png" alt="NexaOS Logo">
+                <span>NexaOS</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="about.html" class="active">About</a>
+                <a href="documentation.html">Documentation</a>
+                <a href="developers.html">Developers</a>
+            </nav>
+
+            <a href="downloads.html" class="nav-button">
+                Download
+                <span>↗</span>
+            </a>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- About Hero -->
+        <section class="about-hero">
+
+            <div class="about-label">
+                ABOUT THE PROJECT
+            </div>
+
+            <h1>
+                Built from<br>
+                <span>the ground up.</span>
+            </h1>
+
+            <p>
+                NexaOS is an independent operating system project
+                focused on exploring how an operating system
+                can be designed, developed and built from scratch.
+                It is a journey of engineering, experimentation
+                and independent creation.
+            </p>
+
+        </section>
+
+
+        <!-- About Content -->
+        <section class="about-content">
+
+
+            <!-- Our Story -->
+            <div class="about-block">
+
+                <div>
+                    <div class="section-label">01 / THE PROJECT</div>
+                    <h2>
+                        What is <span>NexaOS?</span>
+                    </h2>
+                </div>
+
+                <div class="about-text">
+                    <p>
+                        NexaOS is an independent operating system
+                        developed with the goal of creating a
+                        custom computing environment.
+                    </p>
+
+                    <p>
+                        Instead of relying on an existing operating
+                        system as its foundation, the project focuses
+                        on building its own core components and
+                        exploring the fundamentals of computer systems.
+                    </p>
+
+                    <p>
+                        From low-level system development to the
+                        graphical environment, NexaOS is an ongoing
+                        engineering project.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- Vision -->
+            <div class="about-block">
+
+                <div>
+                    <div class="section-label">02 / OUR VISION</div>
+                    <h2>
+                        Beyond existing <span>limits.</span>
+                    </h2>
+                </div>
+
+                <div class="about-text">
+                    <p>
+                        We believe that understanding technology
+                        means going beyond simply using it.
+                        It means exploring how it works and
+                        having the freedom to create something new.
+                    </p>
+
+                    <p>
+                        NexaOS aims to provide an environment
+                        where architecture, design and functionality
+                        can be developed with independence in mind.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- Principles -->
+            <div class="about-block">
+
+                <div>
+                    <div class="section-label">03 / OUR PRINCIPLES</div>
+                    <h2>
+                        The ideas behind <span>NexaOS.</span>
+                    </h2>
+                </div>
+
+                <div class="about-text">
+                    <p>
+                        The project is guided by a few fundamental
+                        ideas that shape its development.
+                    </p>
+
+                    <div class="principles">
+
+                        <article class="principle-card">
+                            <div class="principle-icon">◈</div>
+                            <h3>Independence</h3>
+                            <p>
+                                Building technologies and components
+                                with an independent approach.
+                            </p>
+                        </article>
+
+                        <article class="principle-card">
+                            <div class="principle-icon">⌘</div>
+                            <h3>Engineering</h3>
+                            <p>
+                                Understanding systems through
+                                experimentation and development.
+                            </p>
+                        </article>
+
+                        <article class="principle-card">
+                            <div class="principle-icon">✧</div>
+                            <h3>Innovation</h3>
+                            <p>
+                                Exploring new ideas and possibilities
+                                in operating system design.
+                            </p>
+                        </article>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Development -->
+            <div class="about-block">
+
+                <div>
+                    <div class="section-label">04 / DEVELOPMENT</div>
+                    <h2>
+                        A project in <span>progress.</span>
+                    </h2>
+                </div>
+
+                <div class="about-text">
+                    <p>
+                        NexaOS is actively being developed.
+                        Its architecture, system components
+                        and desktop environment continue to evolve.
+                    </p>
+
+                    <p>
+                        The project is not yet ready for a public
+                        release. More information, documentation
+                        and downloads will become available as
+                        development progresses.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Project Status -->
+        <section class="about-status">
+
+            <div>
+                <h2>The journey is still ongoing.</h2>
+                <p>
+                    NexaOS is currently under active development.
+                    Follow the project as it evolves.
+                </p>
+            </div>
+
+            <span class="status-label">
+                IN DEVELOPMENT
+            </span>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <a href="../index.html" class="logo">
+                    <img src="../assets/images/icon.png" alt="NexaOS Logo">
+                    <span>NexaOS</span>
+                </a>
+
+                <p>
+                    Built independently.<br>
+                    Designed for possibilities.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <div>
+                    <h4>Explore</h4>
+                    <a href="../index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="downloads.html">Downloads</a>
+                </div>
+
+                <div>
+                    <h4>Resources</h4>
+                    <a href="documentation.html">Documentation</a>
+                    <a href="developers.html">Developers</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+            <span>© 2026 NexaOS Project. All rights reserved.</span>
+            <span>Made with independence.</span>
+        </div>
+
+    </footer>
+
+
+    <script src="../js/main.js"></script>
+    <script src="../js/animations.js"></script>
+
+</body>
+</html>
